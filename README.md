@@ -1,4 +1,4 @@
-# 🌾 Analyse de la Production Agricole — ICRISAT
+#  Analyse de la Production Agricole — ICRISAT
 
 ## 1. Présentation du projet
 
